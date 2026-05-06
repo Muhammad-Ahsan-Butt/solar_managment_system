@@ -1,0 +1,14 @@
+[
+  {
+    "date": "2026-04-29",
+    "solar_generated_kwh": 18.4,
+    "home_consumed_kwh": 12.1,
+    "battery_charged_kwh": 4.2,
+    "battery_discharged_kwh": 2.8,
+    "exported_kwh": 2.1,
+    "imported_kwh": 0.0,
+    "best_hour": "12:00",
+    "avg_temp": 19.2,
+    "avg_cloud": 22
+  }
+]

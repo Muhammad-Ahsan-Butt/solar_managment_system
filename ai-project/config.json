@@ -1,0 +1,82 @@
+{
+  "solar": {
+    "panel_count": 10,
+    "panel_area_m2": 1.7,
+    "panel_efficiency": 0.2,  
+    "system_efficiency": 0.85,
+    "panel_tilt_degrees": 30,
+    "azimuth_degrees": 180,
+    "installation_date": "2024-01-01",
+    "inverter_capacity_kw": 5.0
+  },
+  "battery": {
+    "total_capacity_kwh": 10.0,
+    "usable_capacity_kwh": 8.0,
+    "current_charge_kwh": 6.0,
+    "charge_efficiency": 0.95,
+    "discharge_efficiency": 0.95,
+    "max_charge_rate_kw": 3.0,
+    "max_discharge_rate_kw": 3.0,
+    "cycle_count": 120,
+    "design_cycles": 3000,
+    "chemistry": "LiFePO4",
+    "installed_date": "2024-01-01"
+  },
+  "wapda": {
+    "peak_hours": [
+      [
+        18,
+        22
+      ]
+    ],
+    "off_peak_hours": [
+      [
+        23,
+        5
+      ]
+    ],
+    "unit_cost_pkr": 27.0,
+    "net_metering_rate_pkr": 19.0,
+    "monthly_fixed_charges_pkr": 500,
+    "sanctioned_load_kw": 5.0,
+    "meter_number": ""
+  },
+  "location": {
+    "latitude": 34.0151,
+    "longitude": 71.5249,
+    "city": "Peshawar",
+    "timezone": "Asia/Karachi"
+  },
+  "api": {
+    "visual_crossing_key": "C7E27TAAZ5DW2XD36B25LZXPA"
+  },
+  "appliances": [
+    {
+      "name": "AC (1.5 Ton)",
+      "power_w": 1500,
+      "daily_hours": 8,
+      "priority": 1,
+      "category": "cooling",
+      "is_on": true,
+      "schedule": []
+    },
+    {
+      "name": "Refrigerator",
+      "power_w": 150,
+      "daily_hours": 24,
+      "priority": 5,
+      "category": "essential",
+      "is_on": true,
+      "schedule": []
+    },
+    {
+      "name": "Washing Machine",
+      "power_w": 500,
+      "daily_hours": 1,
+      "priority": 3,
+      "category": "shiftable",
+      "is_on": true,
+      "schedule": []
+    }
+  ]
+}
